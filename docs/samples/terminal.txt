@@ -1,0 +1,12 @@
+$ python push_grades_to_sheets.py --dry-run
+
+Dry run (no writes): tab 'Spring 2026' gid= 652396222
+Would update 38 rows (first matching row if duplicate Reg # in Column D).
+  ('221000123', 5, [1, 0.5, 1, 1, 0])
+  ('221000456', 12, [0, 0, 0.5, 0, 0])
+
+$ python push_grades_to_sheets.py
+
+Tab: Spring 2026 (gid= 652396222 )
+Rows updated: 38
+Assignment columns -> F..J: ['Sheet 1', 'Sheet 2', 'Sheet 3', 'Sheet 4', 'Sheet 6']
